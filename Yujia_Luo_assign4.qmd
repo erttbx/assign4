@@ -1,0 +1,147 @@
+---
+title: "ITP-Shopify Store - Assignment 4 - Collections and Navigation"
+author: "Yujia Luo"
+date: today
+
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+    code-fold: true
+
+editor: visual
+
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: auto
+---
+
+# Introduction
+
+This assignment demonstrates how collections and navigation improve product organization and customer browsing in a Shopify online store. Using the CPP Farm Store prototype, I created multiple product collections and updated the navigation menu to provide a better shopping experience.
+
+::: {.callout-note}
+Collections organize products into meaningful groups, making it easier for customers to browse and discover products.
+:::
+
+# Collections / Categories
+
+The following collections were created for the CPP Farm Store.
+
+| Collection | Products |
+|------------|----------|
+| Fresh Produce | Orange, Avocado, Purple Broccoli |
+| Dairy & Refrigerated | Milk, Eggs, Ice Cream |
+| Pantry Essentials | Honey |
+| Beverages | Orange Juice |
+| Featured Products | Orange, Honey, Avocado, Ice Cream |
+
+The collections were organized according to customer shopping behavior. Fresh fruits and vegetables are grouped together, refrigerated products are separated into their own category, pantry items are organized independently, and featured products highlight popular merchandise.
+
+# Navigation Menu
+
+The navigation menu was updated to improve customer browsing and make the store easier to use.
+
+The main menu includes:
+
+- Home
+- Products
+- Gift Baskets
+- Collection
+- Seasonal
+- Contact
+
+Customers can quickly browse products by category instead of searching the entire store.
+
+# Collection Screenshots
+
+The following screenshots demonstrate the collections created in Shopify, collection pages on the storefront, and the navigation menu.
+
+Published collection page and navigation:
+
+![](images/S1.png)
+
+---
+
+Other screenshots:
+
+![](images/S2.png)
+
+---
+
+
+
+![](images/S3.png)
+
+---
+
+
+
+![](images/S4.png)
+
+---
+
+
+
+![](images/S5.png)
+
+---
+
+
+
+![](images/S6.png)
+
+---
+
+
+
+![](images/S7.png)
+
+---
+
+
+![](images/S8.png)
+
+# Merchandising Logic
+
+The products were organized according to how customers naturally shop in a farm store. Fresh Produce contains fruits and vegetables, Dairy & Refrigerated includes refrigerated products such as milk, eggs, and ice cream, while Pantry Essentials contains shelf-stable grocery products like honey. Featured Products highlight popular products to improve visibility and encourage additional purchases. This merchandising strategy creates a logical shopping flow and supports future promotional activities.
+
+> Good merchandising improves product discovery and creates a better online shopping experience.
+
+# Customer Experience
+
+The navigation structure allows customers to locate products quickly by browsing logical categories rather than searching individual products. Collections reduce the number of clicks needed to find products, improve website usability, and create a more organized shopping experience. Featured collections also help customers discover popular products more easily.
+
+::: {.callout-tip}
+Simple navigation and well-organized collections improve customer satisfaction and encourage customers to explore more products.
+:::
+
+# CPP Farm Store Application Reflection
+
+CPP Farm Store should organize its online store based on customer shopping behavior instead of inventory storage. Collections such as Fresh Produce, Dairy & Refrigerated, Pantry Essentials, Beverages, and Featured Products create a logical browsing experience for customers. Seasonal collections can also be introduced in the future to support holiday promotions and highlight limited-time products.
+
+# Conclusion
+
+Creating collections and organizing navigation are essential components of Shopify store management. This assignment demonstrates how product organization, merchandising logic, and navigation design improve customer browsing and create a more effective online retail experience.
+
+# Appendix
+
+## GitHub Repository
+
+https://github.com/erttbx/assign4
+
+## GitHub Pages
+
+https://erttbx.github.io/assign4
+
+---
+
+### Footnote
+
+Shopify recommends using collections to improve product organization and customer browsing.^[https://help.shopify.com]
